@@ -1,0 +1,5 @@
+{
+  "name": "TypeScript BLAS Library",
+  "description": "A library for BLAS (Basic Linear Algebra Subprograms) routines, implemented entirely in TypeScript.",
+  "requestFramePermissions": []
+}
